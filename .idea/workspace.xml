@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="54c5aa15-450b-478a-b23b-fa81b7ad71b8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.npmrc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscode-test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscode/tasks.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/.vscodeignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/CHANGELOG.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/eslint.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/pnpm-lock.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/src/chat.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/src/chatPanel.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/src/client/deepAgentsClient.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/src/extension.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/src/inlineDiff.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/vsc-extension-quickstart.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagent-vscode-extension/webpack.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/api_server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/autonomous_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/simple_autonomous.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/examples/research/langgraph.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/examples/research/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/examples/research/research_agent.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/config.py" beforeDir="false" afterPath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/libs/deepagents-cli/deepagents_cli/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/libs/deepagents-cli/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/libs/deepagents-cli/pyproject.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="35FFF8L4nIFgUhQ2Gg3GUkRhZGw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/jackpk/Documents/Projects/python",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "pnpm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.Color Scheme Font",
+    "ts.external.directory.path": "/home/jackpk/Documents/Projects/deepagents/libs/deepagent-vscode-extension/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-PY-252.27397.106" />
+        <option value="bundled-python-sdk-4e2b1448bda8-9a97661f3031-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.27397.106" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="54c5aa15-450b-478a-b23b-fa81b7ad71b8" name="Changes" comment="" />
+      <created>1762697809053</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762697809053</updated>
+      <workItem from="1762697810475" duration="358000" />
+      <workItem from="1762802002909" duration="1118000" />
+      <workItem from="1762845867192" duration="1227000" />
+      <workItem from="1762868318118" duration="47000" />
+      <workItem from="1762921110261" duration="144000" />
+      <workItem from="1762921495336" duration="19000" />
+      <workItem from="1763617767200" duration="1810000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

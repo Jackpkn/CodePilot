@@ -1,0 +1,137 @@
+{
+  "name": "deepagent-vscode-extension",
+  "displayName": "deepagent_vscode_extension",
+  "description": "",
+  "publisher": "deepagents",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "deepagents-auxiliary",
+          "title": "DeepAgents",
+          "icon": "resources/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "deepagents-auxiliary": [
+        {
+          "icon": "resources/icon.svg",
+          "type": "webview",
+          "id": "deepagents.chatView",
+          "name": "Chat",
+          "contextualTitle": "DeepAgents Chat"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "deepagents.openSidebar",
+        "title": "Open DeepAgents Sidebar",
+        "category": "DeepAgents"
+      },
+      {
+        "command": "deepagents.chat",
+        "title": "Ask Mode",
+        "category": "DeepAgents",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "deepagents.editMode",
+        "title": "Edit Mode",
+        "category": "DeepAgents",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "deepagents.agentMode",
+        "title": "Agent Mode",
+        "category": "DeepAgents",
+        "icon": "$(robot)"
+      },
+      {
+        "command": "deepagents.run",
+        "title": "Run DeepAgents CLI",
+        "category": "DeepAgents"
+      },
+      {
+        "command": "deepagents.startServer",
+        "title": "Start DeepAgents Server",
+        "category": "DeepAgents"
+      },
+      {
+        "command": "deepagents.listAgents",
+        "title": "List Agents",
+        "category": "DeepAgents"
+      },
+      {
+        "command": "deepagents.setApiKey",
+        "title": "Set API Key",
+        "category": "DeepAgents"
+      },
+      {
+        "command": "deepagents.openReadme",
+        "title": "Open README",
+        "category": "DeepAgents"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "deepagents.chat",
+          "when": "view == deepagents.chatView",
+          "group": "navigation"
+        },
+        {
+          "command": "deepagents.editMode",
+          "when": "view == deepagents.chatView",
+          "group": "navigation"
+        },
+        {
+          "command": "deepagents.agentMode",
+          "when": "view == deepagents.chatView",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run package",
+    "compile": "webpack",
+    "watch": "webpack --watch",
+    "package": "webpack --mode production --devtool hidden-source-map",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "pnpm run compile-tests && pnpm run compile && pnpm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/jquery": "^3.5.33",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@types/vscode": "^1.105.0",
+    "@typescript-eslint/eslint-plugin": "^8.45.0",
+    "@typescript-eslint/parser": "^8.45.0",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.36.0",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
+    "webpack": "^5.102.0",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "diff": "^8.0.2",
+    "prismjs": "^1.30.0",
+    "ws": "^8.18.3"
+  }
+}

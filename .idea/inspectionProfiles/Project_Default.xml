@@ -1,0 +1,35 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="langchain" />
+          <option value="langchain-core" />
+          <option value="langchain-openai" />
+          <option value="openai" />
+          <option value="langchain-anthropic" />
+          <option value="langchain-google-genai" />
+          <option value="google-generativeai" />
+          <option value="langchain-huggingface" />
+          <option value="transformers" />
+          <option value="huggingface-hub" />
+          <option value="python-dotenv" />
+          <option value="numpy" />
+          <option value="scikit-learn" />
+          <option value="streamlit" />
+          <option value="firecrawl" />
+          <option value="groq" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="dict.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
